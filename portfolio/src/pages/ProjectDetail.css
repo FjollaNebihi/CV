@@ -1,0 +1,130 @@
+.project-detail {
+  min-height: 100vh;
+  background: linear-gradient(180deg, rgba(252, 231, 243, 0.2) 0%, #FAF9FF 30%);
+  color: #2D2E3E;
+  padding: 2rem;
+}
+
+.project-detail.not-found {
+  max-width: 600px;
+  margin: 0 auto;
+  text-align: center;
+  padding-top: 4rem;
+}
+
+.project-detail.not-found h1 {
+  color: #2D2E3E;
+  margin-bottom: 1rem;
+}
+
+.project-detail.not-found a {
+  color: #6366F1;
+  text-decoration: none;
+}
+
+.project-detail.not-found a:hover {
+  text-decoration: underline;
+}
+
+.back-link {
+  display: inline-block;
+  color: #8E91B2;
+  text-decoration: none;
+  font-size: 0.95rem;
+  margin-bottom: 2rem;
+  transition: color 0.2s;
+}
+
+.back-link:hover {
+  color: #DB2777;
+}
+
+.project-article {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.project-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #2D2E3E;
+  margin: 0 0 0.5rem;
+}
+
+.project-period {
+  font-size: 1rem;
+  color: #8E91B2;
+  margin-bottom: 1.5rem;
+}
+
+.project-tech-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 2rem;
+}
+
+.tech-badge {
+  font-size: 0.85rem;
+  padding: 0.35rem 0.85rem;
+  background: rgba(99, 102, 241, 0.15);
+  color: #6366F1;
+  border-radius: 8px;
+}
+
+.project-section {
+  margin-bottom: 2rem;
+}
+
+.project-section h2 {
+  font-size: 1.25rem;
+  color: #2D2E3E;
+  margin-bottom: 0.75rem;
+}
+
+.project-section p {
+  line-height: 1.7;
+  color: #8E91B2;
+  margin: 0 0 1rem;
+}
+
+.project-section ul {
+  margin: 0;
+  padding-left: 1.5rem;
+  color: #8E91B2;
+  line-height: 1.8;
+}
+
+.project-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.github-btn {
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  background: #6366F1;
+  color: #FAF9FF;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: 500;
+  border: 1px solid #6366F1;
+  transition: all 0.2s;
+}
+
+.github-btn:hover {
+  background: #4F46E5;
+  border-color: #4F46E5;
+}
+
+.github-btn.link-btn {
+  background: linear-gradient(135deg, #F1F0FB 0%, rgba(252, 231, 243, 0.5) 100%);
+  color: #6366F1;
+  border-color: #6366F1;
+}
+
+.github-btn.link-btn:hover {
+  background: rgba(249, 168, 212, 0.2);
+  border-color: #DB2777;
+}
